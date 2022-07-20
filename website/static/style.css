@@ -1,0 +1,44 @@
+body{
+background: #5433FF;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #A5FECB, #20BDFF, #5433FF);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #A5FECB, #20BDFF, #5433FF); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+}
+::-webkit-scrollbar {
+  width: 10px;
+}
+.scroll {
+                margin:4px, 4px;
+                padding:4px;
+                background-color:bg-warning;
+                height: 210px;
+                overflow-x: hidden;
+                overflow-y: auto;
+                text-align:justify;
+            }
+.scroll1 {
+        margin:4px, 4px;
+        padding:4px;
+        width: 600px;
+        height: 510px;
+        overflow-x: hidden;
+        overflow-y: auto;
+        text-align:justify;
+            }
+/* Create two equal columns that floats next to each other */
+.column {
+  float: left;
+  width: 50%;
+  padding: 10px;
+  height: 300px; /* Should be removed. Only for demonstration */
+}
+
+/* Clear floats after the columns */
+.m-10{
+margin-left:80px;
+}
+
+td{
+padding:10px;
+border:solid black
+}

@@ -1,0 +1,21 @@
+{% extends "base.html" %} {% block title %}Admin{% endblock %}
+{% block content %}
+
+    <h1>Admin Area</h1>
+            <div class="container">
+                {% for eachuser in userlist %}
+                <table>
+                 <tr>
+                    <div class="row" style="margin-bottom: 1ex">
+                            <td class="">{{ eachuser.email }}</td><br>
+                            <td class="">{{ eachuser.password }}</td>
+                            <td class="">{{ eachuser.hotel }}</td>
+                            <td class=""><a href="/delete_user/{{ eachuser.id }}" class="btn btn-danger">Delete</a></td>
+                    </div>
+                   </td>
+                  </tr>
+                </table>
+                {% endfor %}
+            </div>
+
+{% endblock %}

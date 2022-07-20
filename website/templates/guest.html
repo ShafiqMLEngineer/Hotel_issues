@@ -1,0 +1,49 @@
+{% extends "base.html" %} {% block title %}Home{% endblock %}
+{% block content%}
+
+<div class="container">
+<div class="row">
+<!--    ----------------  -->
+<form class="col-12 col-sm-12" action="/guest" method="POST">
+<div align="center">
+<label>Select Hotel Name</label><br>
+<input list="hname" name="hname" class="col-sm-6 custom-select custom-select-sm">
+</div>
+
+
+  <datalist autocomplete="'false" autocomplete="off"  id="hname">{% for htel in ht %}<option>{{htel.hotel}}{%endfor%}</datalist>
+
+  <div class="form-group">
+    <label>Name</label>
+    <input name="name" type="text" class="form-control"  placeholder="Enter Name">
+  </div>
+  <div class="form-group">
+    <div class="form-outline">
+  <textarea name="review" class="form-control" id="review" rows="4" placeholder="Write a Review"></textarea>
+</div>
+  </div>
+  <div class="form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Are you sure</label>
+  </div>
+  <button type="submit" class="btn btn-primary mt-3">Submit</button>
+</form>
+  </div>
+</div>
+<!---------------------------------------------------------->
+<div class="container">
+  <div class="col-12 col-sm-12 ">
+    <div align="center">
+<h3 class="text-light">Reviews</h3>
+    <div class="scroll1">
+  {% for rws in rw %}
+    <p class="ml-5"><b>{{rws.name}} : ({{rws.hname}})</b></p>
+    <p class="ml-5">{{rws.id}}) {{ rws.reviews }} </p>
+        <hr>
+  {% endfor %}
+   </div>
+</div>
+</div>
+</div>
+
+{% endblock%}
